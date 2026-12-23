@@ -6,7 +6,7 @@ Computation has a mathematical structure behind it. This course studies that str
 
 - **What is computation?** Finite automata and Turing machines
 - **What can be computed?** Decidability, undecidability, Gödel
-- **What can be computed efficiently?** P, NP, space, randomness, PCP
+- **What can be computed efficiently?** P, NP, space, randomness, PCP, interactive proofs
 
 Slides are posted weekly as `lecN_slides_*.pdf`.
 
@@ -29,6 +29,7 @@ Slides are posted weekly as `lecN_slides_*.pdf`.
 | 13 | 24 | Randomized computation |
 | 14 | 25 | Logarithmic space |
 | 15 | 26–27 | PCP theorem, linearity testing and Fourier analysis |
+| 16 | 28 | Interactive proofs and the IP = PSPACE theorem |
 
 ## About the Lecture Notes
 
