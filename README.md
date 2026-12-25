@@ -33,7 +33,7 @@ Slides are posted weekly as `lecN_slides_*.pdf`.
 
 ## About the Lecture Notes
 
-From 2022 to 2025, I taught this course at Fudan University by writing on a screen or a blackboard. In 2026, I turned those handwritten notes into slides and used AI to augment the material and create some of the cartoons.
+From 2022 to 2025, I taught this course at Fudan University by writing on a screen or a blackboard. In 2026, with the help of AI (Claude, ChatGPT, and DeepSeek), I turned those handwritten notes into slides, augmented the material, and created some of the cartoons.
 
 Comments and corrections are welcome by email.
 
