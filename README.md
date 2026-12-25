@@ -33,7 +33,9 @@ Slides are posted weekly as `lecN_slides_*.pdf`.
 
 ## About the Lecture Notes
 
-These slides build on the materials from my previous offerings of this course at Fudan University (2022–2025). I directed their revision and production, and the slides were generated with the assistance of AI tools, including Claude, ChatGPT, and DeepSeek. I review and edit the content, so any remaining errors are mine; corrections are welcome by email.
+From 2022 to 2025, I taught this course at Fudan University by writing on a screen or a blackboard. In 2026, I turned those handwritten notes into slides and used AI to augment the material and create some of the cartoons.
+
+Comments and corrections are welcome by email.
 
 ## About The Instructor
 
